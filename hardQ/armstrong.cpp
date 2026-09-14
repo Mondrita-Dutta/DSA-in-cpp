@@ -2,13 +2,13 @@
 #include<cmath> 
 using namespace std;
 // // Helper function to calculate power (avoids floating-point issues)
-// int power(int base, int exp){
-//     int result = 1;
-//     for(int i = 0; i < exp; i++){
-//         result *= base;
-//     }
-//     return result;
-// }
+int pow(int base, int exp){
+    int result = 1;
+    for(int i = 0; i < exp; i++){
+        result *= base;
+    }
+    return result;
+}
 int count(int num){
     int count = 0;
     int temp = num;
