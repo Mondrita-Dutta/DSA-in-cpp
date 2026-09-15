@@ -4,10 +4,10 @@ using namespace std;
 void binary_search(int arr[],int n){
     
     // code----------------->
-    int start=0,end=n-1,ans;
-    while(start<end){
+    int start=0,end=n-1,ans=arr[0];
+    while(start<=end){
         int mid=(start+((end-start)/2));
-        if(arr[mid]>arr[0]){
+        if(arr[mid]>=arr[0]){
             start=mid+1;
         }
         else {

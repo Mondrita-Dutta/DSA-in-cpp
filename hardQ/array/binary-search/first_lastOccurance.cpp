@@ -7,7 +7,7 @@ int main(){
 
     int arr[10];
     cout<<"enter "<<10<<" arr elements in increasing manner :";
-    
+     
 
     for(int i=0;i<10;i++){
         cin>>arr[i];
