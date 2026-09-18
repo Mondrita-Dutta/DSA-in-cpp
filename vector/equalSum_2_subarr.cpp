@@ -6,7 +6,7 @@ int main(){
     
     for(int i=0;i<5-1;i++){
         int fpart=0,lpart=0;
-        for(int j=0;j<=i;j++){
+        for(int j=0;j<=i;j++){    
             fpart+=v[j];
         }
         for(int k=i+1;k<5;k++){

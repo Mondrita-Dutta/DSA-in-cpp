@@ -14,10 +14,13 @@ int main() {
 
 cout<<endl;
     // binary search 1 el
-    cout<<"after binary_search: the result is  ";
+    cout<<"after binary_search 23: the result is  ";
     cout<<binary_search(vec.begin(),vec.end(),23)<<endl;
-cout<<"after binary_search: the result is  ";
+cout<<"after binary_search 29: the result is  ";
     cout<<binary_search(vec.begin(),vec.end(),29)<<endl;
+// 1 → true
+// 0 → false
+
 //    the idxb of an el(28) in vector
 cout<<"after find: the result is ,idx of 28 is : ";
     cout<<find(vec.begin(),vec.end(),28)-vec.begin()<<endl;
