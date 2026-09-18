@@ -12,25 +12,41 @@ int main() {
     vec.push_back(36);
     vec.push_back(18);
 
-    // sorting increasing order
-    sort(vec.begin(),vec.end());
-    for(int i=0;i<vec.size();i++){
-        cout<<vec[i]<<" ";
+// iterator
+// v.begin() and v.end() return iterators
+// vector<int>::iterator i = v.begin();
+// *i means:"give me the value at the location where this iterator is pointing."
+    vector<int>v(5);
+    cout<<"enter 5 elements in vector :";
+    for(auto  i=v.begin();i!=v.end();i++){
+        cin>>*i;    //it means dereferencing the iterator to get the value it points to
     }
-    cout<<endl;
+    cout<<"the elements in vector are :";
+    for(auto  i=v.begin();i!=v.end();i++){
+        cout<<*i<<" ";    //it means dereferencing the iterator to get the value it points to
+    }
 
-    // sorting decreasing order
-    // sort(vec.begin(),vec.end(),greater<int>());
-    sort(vec.rbegin(),vec.rend());
-    for(int i=0;i<vec.size();i++){
-        cout<<vec[i]<<" ";
-    }
-cout<<endl;
+//     // sorting increasing order
+//     sort(vec.begin(),vec.end());
+//     for(int i=0;i<vec.size();i++){
+//         cout<<vec[i]<<" ";
+//     }
+//     cout<<endl;
+
+//     // sorting decreasing order
+//     // sort(vec.begin(),vec.end(),greater<int>());
+//     sort(vec.rbegin(),vec.rend());
+//     for(int i=0;i<vec.size();i++){
+//         cout<<vec[i]<<" ";
+//     }
+// cout<<endl;
   
 
    
 
 
+
+    return 0;
 }
 
 
