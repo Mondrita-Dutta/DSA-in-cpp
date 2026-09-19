@@ -18,6 +18,10 @@ int main() {
     //     cout<<vector<<" ";
     // }
 
+        // for(auto vector:v){
+    //     cout<<vector<<" ";
+    // }
+
 // while loop...............
     int i=0;
     while(i<v.size()){

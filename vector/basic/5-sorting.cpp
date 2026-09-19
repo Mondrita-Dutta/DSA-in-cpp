@@ -28,21 +28,21 @@ int main() {
 
 //     // sorting increasing order
 // 
-//     sort(vec.begin(),vec.end());
-//     for(int i=0;i<vec.size();i++){
-//         cout<<vec[i]<<" ";
-//     }
-//     cout<<endl;
+    sort(vec.begin(),vec.end());
+    for(int i=0;i<vec.size();i++){
+        cout<<vec[i]<<" ";
+    }
+    cout<<endl;
 
 
 //     // sorting decreasing order
 // greater<int>   is the type of the comparison object.
 // 
-//     // sort(vec.begin(),vec.end(),greater<int>());     creates an object of that type and passes it to sort()
-//     sort(vec.rbegin(),vec.rend());
-//     for(int i=0;i<vec.size();i++){
-//         cout<<vec[i]<<" ";
-//     }
+    // sort(vec.begin(),vec.end(),greater<int>());     creates an object of that type and passes it to sort()
+    sort(vec.rbegin(),vec.rend());
+    for(int i=0;i<vec.size();i++){
+        cout<<vec[i]<<" ";
+    }
 // cout<<endl;
   
 
