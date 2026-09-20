@@ -1,0 +1,15 @@
+#include <algorithm>----------->
+
+Function	Example	What it does
+sort()	sort(v.begin(), v.end())	Sorts elements
+reverse()	reverse(v.begin(), v.end())	Reverses elements
+find()	find(v.begin(), v.end(), 5)	Finds an element
+binary_search()	binary_search(v.begin(), v.end(), 5)	Checks whether element exists in sorted range
+max()	max(a, b)	Larger value
+min()	min(a, b)	Smaller value
+swap()	swap(a, b)	Swaps two values
+count()	count(v.begin(), v.end(), 5)	Counts occurrences
+max_element()	max_element(v.begin(), v.end())	Iterator to largest element
+min_element()	min_element(v.begin(), v.end())	Iterator to smallest element
+rotate()	rotate(v.begin(), v.begin()+2, v.end())	Rotates elements
+accumulate()*	accumulate(v.begin(), v.end(), 0)	Calculates sum
