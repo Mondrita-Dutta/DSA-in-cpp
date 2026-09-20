@@ -23,7 +23,7 @@ int main() {
     cin >> target;
     
     // for sorteed array only
-
+// TC:o(n)  SC:o(1)
 
     int lptr = 0;
     int rptr = v.size() - 1;
@@ -46,6 +46,7 @@ int main() {
 }
 
 // leetcode: for sorted array only
+// You are given a 1-indexed array of integers numbers that is already sorted in non-decreasing order.
 // class Solution {
 // public:
 //     vector<int> twoSum(vector<int>& nums, int target) {
@@ -55,8 +56,8 @@ int main() {
 //         while (lptr < rptr) {
 //             int sum = nums[lptr] + nums[rptr];
 //             if (sum == target) {
-//                 twos.push_back(lptr);
-//                 twos.push_back(rptr);
+//                 twos.push_back(lptr+1);   //because the question is 1-indexed, so we add 1 to the indices
+//                 twos.push_back(rptr+1);
 //                 return twos;
 //             } else if (sum < target) {
 //                 lptr++;
