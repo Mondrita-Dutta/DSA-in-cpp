@@ -2,8 +2,7 @@
 #include<vector>
 using namespace std;
 int main(){
-  
-    vector<int>v(4);
+    vector<int>v(4);  
     cout<<"enter the elements of the vector"<<endl;
     for(int i=0;i<v.size();i++){
         cin>>v[i];
