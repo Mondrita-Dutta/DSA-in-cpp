@@ -15,6 +15,8 @@ int main(){
 
     int minh;
 
+                                                                              
+
     cout << "Enter the heights of buildings" << endl;
 
     for(int i = 0; i < heightarr.size(); i++){
