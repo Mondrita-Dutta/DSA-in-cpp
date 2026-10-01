@@ -16,7 +16,7 @@ int main() {
 
     int target = 25;
     int start=0,end=rows*cols-1;
-    while(start<=end){
+    while(start<=end){                              
         int mid=start+(end-start)/2;
         int row_idx=mid/cols;
         int col_idx=mid%cols;
