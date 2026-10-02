@@ -2,8 +2,7 @@
 #include<vector>
 using namespace std;
 
-// Time: O(m + n)
-// Space: O(1)
+
 
 
 int main() {
