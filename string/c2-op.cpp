@@ -25,5 +25,9 @@ int main(){
     // Escape characters are used to represent special characters in a string. For example, \n is used to represent a new line, \t is used to represent a tab, and \\ is used to represent a backslash.
     string str="this is a \"quotation\" sentance";
     cout<<"The string with escape characters is: "<<str<<endl;
+    
+    // how tto print slash in a string
+    string str2="this is a backslash \\ sentance";
+    cout<<"The string with backslash is: "<<str2<<endl;
     return 0;
 }
