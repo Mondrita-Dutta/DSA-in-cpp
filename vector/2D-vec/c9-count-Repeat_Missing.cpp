@@ -3,8 +3,6 @@
 using namespace std;
 
 
-
-
 int main() {
     cout<<"put size of array: ";
     int n;
@@ -25,6 +23,5 @@ int main() {
             cout<<"repeated number is "<<i+1<<endl;
         }
     }
-
 
 }
